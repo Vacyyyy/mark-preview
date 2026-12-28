@@ -1,11 +1,17 @@
 build/
+result
+result-*
 .cache/
 .agents/
 compile_commands.json
 
-# Downloaded by scripts/fetch-assets.sh
+# Generated / fetched at build time
+src/Assets.h
+assets.xml
+viewer.gresource
+licenses/
 assets/katex/
 assets/mermaid/
 assets/highlight/
-assets/github-light.css
-assets/github-dark.css
+assets/github-markdown-dark.css
+assets/github-markdown-light.css

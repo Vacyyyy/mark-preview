@@ -1,6 +1,7 @@
 MIT License
 
 Copyright (c) 2026 komagata
+Copyright (c) 2026 Vacyyyy (fork modifications)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -22,15 +23,15 @@ SOFTWARE.
 
 ---
 
-This binary bundles the following third-party assets, downloaded at build
-time by `scripts/fetch-assets.sh` and embedded as byte arrays:
+Third-party web assets bundled at build time:
 
-- KaTeX                 (MIT)        https://github.com/KaTeX/KaTeX
-- Mermaid               (MIT)        https://github.com/mermaid-js/mermaid
-- highlight.js          (BSD-3)      https://github.com/highlightjs/highlight.js
-- github-markdown-css   (MIT)        https://github.com/sindresorhus/github-markdown-css
+- KaTeX                 (MIT)       https://github.com/KaTeX/KaTeX
+- Mermaid               (MIT)       https://github.com/mermaid-js/mermaid
+- highlight.js          (BSD-3)     https://github.com/highlightjs/highlight.js
+- github-markdown-css   (MIT)       https://github.com/sindresorhus/github-markdown-css
 
-Source library used at build time (not embedded):
+System libraries dynamically linked at runtime (not embedded):
 
-- cmark-gfm             (BSD-2)      https://github.com/github/cmark-gfm
-- wxWidgets             (wxWindows)  https://www.wxwidgets.org/
+- cmark-gfm             (BSD-2)     https://github.com/github/cmark-gfm
+- GTK 3                 (LGPL-2.1)  https://www.gtk.org/
+- WebKit2GTK            (LGPL-2.1)  https://webkitgtk.org/
